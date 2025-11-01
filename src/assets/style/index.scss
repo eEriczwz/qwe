@@ -1,0 +1,35 @@
+// 引入变量
+@use "/src/assets/style/variables" as *;  // "as *" 表示引入所有变量/混合器
+@use "/src/assets/style/reset" as *;
+// 引入重置样式（可使用normalize.css或自定义）
+@use "/src/assets/style/reset" as *;
+
+// 全局样式
+body {
+  font-family: $font-family;
+  font-size: $font-size-base;
+  color: $text-primary;
+  background-color: $bg-color;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5; // 行高适中，易读
+}
+
+// 通用类（供全项目使用）
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+// 老年友好交互样式（按钮、输入框等）
+.el-button {
+  padding: 10px 20px; // 按钮更大，易点击
+  font-size: $font-size-base;
+}
+
+.el-input__inner {
+  height: 44px; // 输入框更高，易输入
+  font-size: $font-size-base;
+}

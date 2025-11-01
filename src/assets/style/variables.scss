@@ -1,0 +1,19 @@
+// 颜色（老年友好：高对比度、柔和色调）
+$primary-color: #1677ff; // 主色（蓝色：信任、专业）
+$success-color: #52c41a; // 成功色（绿色）
+$warning-color: #faad14; // 警告色（黄色）
+$danger-color: #ff4d4f; // 危险色（红色）
+$text-primary: #333333; // 主要文字（深灰，易读）
+$text-secondary: #666666; // 次要文字
+$bg-color: #f5f7fa; // 背景色（浅灰，减少视觉疲劳）
+$card-bg: #ffffff; // 卡片背景
+
+// 字体（老年友好：较大字号、清晰字体）
+$font-size-base: 16px; // 基础字号（比默认大1-2px）
+$font-size-large: 18px; // 大字号
+$font-size-small: 14px; // 小字号
+$font-family: "PingFang SC", "Microsoft YaHei", sans-serif; // 无衬线字体，易读
+
+// 圆角与阴影（柔和风格）
+$border-radius: 8px; // 卡片圆角
+$box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); // 卡片阴影
